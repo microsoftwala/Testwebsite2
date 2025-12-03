@@ -1,6 +1,6 @@
 asgiref==3.7.1
 dj-database-url==2.0.0
-Django==4.2.1
+Django==4.2.27
 django-environ==0.10.0
 djangorestframework==3.14.0
 environ==1.0
